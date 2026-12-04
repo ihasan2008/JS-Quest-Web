@@ -30,7 +30,7 @@ export function Sidebar() {
         <NavLink to="/" className="block focus-visible:outline-2 focus-visible:outline-amber-500">
           <div className="flex items-center gap-2.5">
             <img
-              src="/logo.png"
+              src={`${import.meta.env.BASE_URL}logo.png`}
               alt={t('app.name')}
               referrerPolicy="no-referrer"
               className="h-9 w-9 shrink-0 rounded-lg border border-amber-500/30 object-cover"
