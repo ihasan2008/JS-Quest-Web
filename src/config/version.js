@@ -1,0 +1,3 @@
+export const APP_VERSION_DATE = '2026.12.02';
+export const APP_VERSION_DISPLAY = `v${APP_VERSION_DATE}`;
+export const APP_VERSION_CODE = 20261202;
