@@ -29,7 +29,7 @@ export function TopBar({ mobileMenuOpen, onToggleMobileMenu }) {
           className="flex items-center gap-2 font-display text-base font-bold tracking-tight text-slate-900 dark:text-slate-100 lg:hidden whitespace-nowrap shrink-0"
         >
           <img
-            src="/logo.png"
+            src={`${import.meta.env.BASE_URL}logo.png`}
             alt={t('app.name')}
             referrerPolicy="no-referrer"
             className="h-7 w-7 shrink-0 rounded-md border border-amber-500/30 object-cover"
